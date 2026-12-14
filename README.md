@@ -6,6 +6,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -45,4 +46,12 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
