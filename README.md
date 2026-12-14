@@ -25,6 +25,7 @@ LeetCode Solutions
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -54,4 +55,24 @@ LeetCode Solutions
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
