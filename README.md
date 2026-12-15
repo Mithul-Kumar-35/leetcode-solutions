@@ -26,6 +26,7 @@ LeetCode Solutions
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0050-powx-n) |
 | [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
@@ -85,4 +86,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
