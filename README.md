@@ -5,6 +5,7 @@ LeetCode Solutions
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -15,6 +16,7 @@ LeetCode Solutions
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## String
 |  |
