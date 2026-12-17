@@ -11,6 +11,7 @@ LeetCode Solutions
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,4 +93,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0050-powx-n) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
