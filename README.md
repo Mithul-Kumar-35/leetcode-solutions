@@ -7,6 +7,7 @@ LeetCode Solutions
 | ------- |
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
+| [0198-house-robber](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0198-house-robber) |
 | [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -62,6 +63,7 @@ LeetCode Solutions
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0198-house-robber) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
