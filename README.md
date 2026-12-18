@@ -7,6 +7,7 @@ LeetCode Solutions
 | ------- |
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
+| [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
@@ -43,6 +44,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
+| [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
