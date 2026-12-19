@@ -10,6 +10,7 @@ LeetCode Solutions
 | [0198-house-robber](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0198-house-robber) |
 | [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -26,6 +27,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
 |  |
@@ -124,4 +126,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
