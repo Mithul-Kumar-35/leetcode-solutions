@@ -130,4 +130,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Linked List
+|  |
+| ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 <!---LeetCode Topics End-->
