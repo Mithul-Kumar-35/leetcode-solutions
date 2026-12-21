@@ -100,11 +100,13 @@ LeetCode Solutions
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Recursion
@@ -150,9 +152,11 @@ LeetCode Solutions
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
