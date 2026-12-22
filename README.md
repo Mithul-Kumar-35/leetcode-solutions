@@ -24,6 +24,7 @@ LeetCode Solutions
 | ------- |
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -31,6 +32,7 @@ LeetCode Solutions
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -44,12 +46,14 @@ LeetCode Solutions
 ## Greedy
 |  |
 | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
@@ -159,4 +163,8 @@ LeetCode Solutions
 | ------- |
 | [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
