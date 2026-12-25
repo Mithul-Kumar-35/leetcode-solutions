@@ -46,6 +46,7 @@ LeetCode Solutions
 | [0050-powx-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0050-powx-n) |
 | [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
@@ -114,12 +115,14 @@ LeetCode Solutions
 | ------- |
 | [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Recursion
 |  |
@@ -178,5 +181,6 @@ LeetCode Solutions
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
