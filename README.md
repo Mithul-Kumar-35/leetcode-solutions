@@ -50,6 +50,7 @@ LeetCode Solutions
 | [0319-bulb-switcher](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [1486-xor-operation-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
+| [1492-the-kth-factor-of-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
@@ -190,4 +191,12 @@ LeetCode Solutions
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
