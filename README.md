@@ -39,6 +39,7 @@ LeetCode Solutions
 | [2262-total-appeal-of-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
@@ -53,6 +54,7 @@ LeetCode Solutions
 | [1486-xor-operation-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1492-the-kth-factor-of-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -193,6 +195,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
