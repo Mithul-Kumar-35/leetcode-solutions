@@ -22,6 +22,7 @@ LeetCode Solutions
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -83,6 +84,7 @@ LeetCode Solutions
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
