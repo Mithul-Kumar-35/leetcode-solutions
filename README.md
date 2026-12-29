@@ -7,6 +7,7 @@ LeetCode Solutions
 | ------- |
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -76,6 +77,7 @@ LeetCode Solutions
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
 ## Sliding Window
 |  |
@@ -166,6 +168,7 @@ LeetCode Solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Linked List
 |  |
