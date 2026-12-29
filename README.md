@@ -8,6 +8,7 @@ LeetCode Solutions
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0164-maximum-gap](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0164-maximum-gap) |
 | [0198-house-robber](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0414-third-maximum-number](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0713-subarray-product-less-than-k](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0713-subarray-product-less-than-k) |
@@ -50,6 +51,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 | [0292-nim-game](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
@@ -143,6 +145,7 @@ LeetCode Solutions
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Bucket Sort
 |  |
@@ -204,6 +207,7 @@ LeetCode Solutions
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1492-the-kth-factor-of-n) |
 ## Prime Factorization
 |  |
@@ -233,4 +237,16 @@ LeetCode Solutions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
