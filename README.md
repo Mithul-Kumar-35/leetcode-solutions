@@ -31,6 +31,7 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0387-first-unique-character-in-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
@@ -39,6 +40,7 @@ LeetCode Solutions
 ## String
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -198,6 +200,7 @@ LeetCode Solutions
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Bit Manipulation
@@ -256,4 +259,8 @@ LeetCode Solutions
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0204-count-primes) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Mithul-Kumar-35/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
